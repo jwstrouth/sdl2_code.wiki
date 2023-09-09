@@ -12,11 +12,12 @@ On another SanDisk USB drive setup the Fedora 38 installation drive.
 # Using Fedora Media Writer
 ## Install
 - sudo dnf install mediawriter
-## Run mediawriter
-- Writing the ISO image to the USB drive
+## Create Fedora 38 USB Drive
+- launch mediawriter
 - Plug in a USB drive
-- Select image source (download automatically) and Fedora Edition
-- To write the image onto the media, click the Download and Write button
+- Select image source (download automatically) and press next
+- Select Fedora Release (Official Editions and Fedora Workstation) and press next
+- Select Version (38), Hardware Architecture (Intel/AMD 64bit), USB Drive (USB SanDisk 3.2Gen1) and press Download $ Write
 
 ## Boot Fedora 38 installation USB drive
 - follow Fedora 38 installation steps:
