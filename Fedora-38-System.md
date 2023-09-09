@@ -1,6 +1,6 @@
 # Fedora 38 system setup
 
-On an old Samsung All-One PC, setup Fedora 32 using Cinnamon Desktop as follows,
+On an old Samsung All-One PC, setup Fedora 38 using Cinnamon Desktop as follows,
 
 I got a SanDisk Ultra USB 3.0 64GB memory stick from Walmart.  I think they are $20 a piece or maybe 2 for $20.  This will be my disk drive for the Fedora system :)
 
