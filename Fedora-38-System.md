@@ -6,7 +6,7 @@ I got a SanDisk Ultra USB 3.0 64GB memory stick from Walmart.  I think they are 
 
 On another SanDisk USB drive setup the Fedora 38 installation drive.
 
-## Download Fedora 38
+## Fedora 38 Download Site (If Needed)
 - https://fedoraproject.org/workstation/download/
 
 # Using Fedora Media Writer
