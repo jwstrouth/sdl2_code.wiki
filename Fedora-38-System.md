@@ -52,5 +52,6 @@ On another SanDisk USB drive setup the Fedora 38 installation drive.
 - tomboy
 - chrome
 - CodeBlocks
+- GitHub Desktop
 
 
